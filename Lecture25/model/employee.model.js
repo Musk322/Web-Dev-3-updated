@@ -20,7 +20,7 @@ const employeeSchema = new Schema({
     },
     contact:{
         type: Number,
-        required: true
+        required:true
     },
     age:{
         type: Number,
